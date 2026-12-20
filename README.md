@@ -6,6 +6,10 @@
 - ไฟล์เดียว: `index.html` (push ขึ้น `main` = deploy ผ่าน GitHub Pages)
 - ข้อมูล: Google Sheet "ฐานข้อมูลผู้รับพัสดุ (Shipping Recipients)" แท็บ `Recipients`
 
+## v1.6 — 20 ธ.ค. 2569
+- แก้ต่อจาก v1.5: เอา flexbox และ `overflow: hidden` ออกจาก `.sheet-page` / `.label` ตอนพิมพ์ทั้งหมด (`.label` ใช้ `display: block`, บล็อกผู้รับ `.rec-wrap` ใช้ `position: absolute` ชิดขอบล่างขวา) กัน Chrome Print Preview ดันบล็อกผู้รับหลุดหน้า 2
+- ปรับความสูงตอนพิมพ์เป็น `209mm` (A4 เต็ม) / `296mm` (ครึ่ง A4, ใบละ `148mm`) และอัปเดต cache ของ `sw.js` เป็น `label-v1.6`
+
 ## v1.5 — 20 ธ.ค. 2569
 - แก้: พิมพ์โหมด **A4 เต็ม** แล้วตัวหนังสือผู้รับหาย / หลุดไปหน้า 2
   - กำหนด `.mode-full .label` ตอนพิมพ์เป็น `height: 209.5mm !important; flex: none !important; aspect-ratio: auto !important;` เหมือนโหมดครึ่ง A4
