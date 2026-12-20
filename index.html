@@ -111,7 +111,7 @@
         padding: 0 !important;
         background: #ffffff !important;
         width: 100% !important;
-        height: 100% !important;
+        height: auto !important;
       }
 
       .no-print {
@@ -123,7 +123,7 @@
         margin: 0 !important;
         padding: 0 !important;
         width: 100% !important;
-        height: 100% !important;
+        height: auto !important;
         max-width: none !important;
         background: transparent !important;
       }
@@ -141,6 +141,7 @@
       }
 
       .sheet-page {
+        display: block !important;
         box-shadow: none !important;
         border: none !important;
         margin: 0 !important;
@@ -164,6 +165,12 @@
 
       .mode-half .label {
         height: 148.5mm !important;
+        flex: none !important;
+        aspect-ratio: auto !important;
+      }
+
+      .mode-full .label {
+        height: 209.5mm !important;
         flex: none !important;
         aspect-ratio: auto !important;
       }
@@ -196,7 +203,7 @@
           <i data-lucide="printer" class="w-5 h-5"></i>
         </div>
         <div class="truncate">
-          <h1 class="text-sm sm:text-base font-bold text-slate-800 leading-tight truncate">พิมพ์ใบปะหน้าพัสดุ <span class="text-[10px] font-semibold text-slate-400 align-middle">v1.4</span></h1>
+          <h1 class="text-sm sm:text-base font-bold text-slate-800 leading-tight truncate">พิมพ์ใบปะหน้าพัสดุ <span class="text-[10px] font-semibold text-slate-400 align-middle">v1.5</span></h1>
           <div class="flex items-center gap-1.5">
             <span id="cloudStatusDot" class="w-2 h-2 rounded-full bg-slate-300"></span>
             <p id="cloudStatusText" class="text-[11px] text-slate-500 truncate">เก็บในเครื่อง (ยังไม่ได้เชื่อม Sheets)</p>

@@ -6,6 +6,11 @@
 - ไฟล์เดียว: `index.html` (push ขึ้น `main` = deploy ผ่าน GitHub Pages)
 - ข้อมูล: Google Sheet "ฐานข้อมูลผู้รับพัสดุ (Shipping Recipients)" แท็บ `Recipients`
 
+## v1.5 — 20 ธ.ค. 2569
+- แก้: พิมพ์โหมด **A4 เต็ม** แล้วตัวหนังสือผู้รับหาย / หลุดไปหน้า 2
+  - กำหนด `.mode-full .label` ตอนพิมพ์เป็น `height: 209.5mm !important; flex: none !important; aspect-ratio: auto !important;` เหมือนโหมดครึ่ง A4
+  - เปลี่ยน `.sheet-page` ตอนพิมพ์เป็น `display: block !important;` และ `html, body, #appLayout, #previewPanel, #paperWrapper` เป็น `height: auto !important;`
+
 ## v1.4 — 16 ต.ค. 2569
 - ปรับขนาดป้ายระวังแตกให้ลงตัว: ครึ่ง A4 กว้าง 34 มม., A4 เต็ม 55 มม. (เดิม 42 มม. เท่ากันทุกโหมด)
 - ป้ายขยายตามขนาดตัวอักษรที่เลือก (เล็ก ×0.9, กลาง ×1, ใหญ่ ×1.12, ใหญ่พิเศษ ×1.25)
