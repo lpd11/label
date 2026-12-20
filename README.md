@@ -6,6 +6,10 @@
 - ไฟล์เดียว: `index.html` (push ขึ้น `main` = deploy ผ่าน GitHub Pages)
 - ข้อมูล: Google Sheet "ฐานข้อมูลผู้รับพัสดุ (Shipping Recipients)" แท็บ `Recipients`
 
+## v1.7 — 20 ธ.ค. 2569
+- แก้หน้า 2 ว่างในโหมด **A4 เต็ม** (แนวนอน): สาเหตุจาก `body` มีคลาส Tailwind `min-h-screen` (`min-height: 100vh`) ซึ่งบนจอคอมสูงกว่าหน้า A4 แนวนอน (`210 มม.`) ทำให้ดันขึ้นหน้าว่าง 1 หน้า
+- เพิ่ม `min-height: 0 !important;` ให้ `html, body` และ `#appLayout, #previewPanel, #paperWrapper` ใน `@media print` และอัป `sw.js` เป็น `label-v1.7`
+
 ## v1.6 — 20 ธ.ค. 2569
 - แก้ต่อจาก v1.5: เอา flexbox และ `overflow: hidden` ออกจาก `.sheet-page` / `.label` ตอนพิมพ์ทั้งหมด (`.label` ใช้ `display: block`, บล็อกผู้รับ `.rec-wrap` ใช้ `position: absolute` ชิดขอบล่างขวา) กัน Chrome Print Preview ดันบล็อกผู้รับหลุดหน้า 2
 - ปรับความสูงตอนพิมพ์เป็น `209mm` (A4 เต็ม) / `296mm` (ครึ่ง A4, ใบละ `148mm`) และอัปเดต cache ของ `sw.js` เป็น `label-v1.6`
